@@ -1729,7 +1729,7 @@
   ],
   [
    "Alpaca Club entrance - per pax",
-   15,
+   20,
    10,
    "pax"
   ],
@@ -1852,6 +1852,24 @@
    -60,
    "pax",
    "Island Trip to Sapi and Manukan Island"
+  ],
+  [
+   "Spring Garden entrance - per pax",
+   10,
+   10,
+   "pax"
+  ],
+  [
+   "Strawberry Farm entrance - per pax",
+   5,
+   5,
+   "pax"
+  ],
+  [
+   "Sosodikon Hill entrance - per pax",
+   6,
+   6,
+   "pax"
   ]
  ],
  "paxNotes": [
